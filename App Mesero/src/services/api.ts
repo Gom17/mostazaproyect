@@ -29,7 +29,7 @@ try {
   }
 } catch (e) {}
 
-const fetchWithTimeout = async (url: string, options: RequestInit = {}, timeoutMs = 7000): Promise<Response> => {
+const fetchWithTimeout = async (url: string, options: RequestInit = {}, timeoutMs = 25000): Promise<Response> => {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -38,6 +38,11 @@ const fetchWithTimeout = async (url: string, options: RequestInit = {}, timeoutM
       signal: controller.signal,
     });
     return res;
+  } catch (err: any) {
+    if (err.name === 'AbortError' || err.message?.includes('canceled') || err.message?.includes('timeout') || err.message?.includes('Network request failed')) {
+      throw new Error('El servidor tardó en responder. Verificá que el celular esté en la misma red Wi-Fi y reintentá.');
+    }
+    throw err;
   } finally {
     clearTimeout(timeout);
   }
@@ -79,7 +84,7 @@ export const ApiService = {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({ email: email.trim(), app: 'mesero' })
-      });
+      }, 30000);
       return await res.json();
     } catch (e: any) {
       return { ok: false, error: e.message || 'Error de conexión con el servidor.' };
@@ -93,7 +98,7 @@ export const ApiService = {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({ email: email.trim(), codigo: codigo.trim(), app: 'mesero' })
-      });
+      }, 20000);
       const data = await res.json();
       if (data.ok && data.mesero) {
         currentMesero = {

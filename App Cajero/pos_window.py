@@ -1234,7 +1234,7 @@ class POSWindow:
         mp_info_box = tk.Frame(f_mp, bg="#F0F9FF", relief="solid", bd=1, padx=8, pady=4)
         mp_info_box.pack(fill="x", pady=(2, 4))
         tk.Label(mp_info_box, text=f"Titular: {BANCO_TITULAR}  |  Alias: {BANCO_ALIAS}  |  CVU: {BANCO_CVU}", font=(FONT_FAMILY, 8, "bold"), fg="#0369A1", bg="#F0F9FF").pack()
-        tk.Label(mp_info_box, text="🧪 Test Buyer MP: test_user_4298537724830968734@testuser.com (Clave: kqTMwlqBUK) | Tarjeta: 5031 7557 3453 0604", font=(FONT_FAMILY, 7), fg="#0C4A6E", bg="#F0F9FF").pack()
+        tk.Label(mp_info_box, text="🧪 Test Buyer MP: test_user_3396812459521297521@testuser.com (Clave: xOypfBFrON) | Tarjeta: 5031 7557 3453 0604", font=(FONT_FAMILY, 7), fg="#0C4A6E", bg="#F0F9FF").pack()
 
         f_mp_actions = tk.Frame(f_mp, bg=COLOR_WHITE)
         f_mp_actions.pack(fill="x", pady=2)
@@ -1251,7 +1251,7 @@ class POSWindow:
             modal.clipboard_append(mp_state["init_point"])
             messagebox.showinfo(
                 "Link Checkout Pro Copiado",
-                f"Se copió el link oficial de Mercado Pago al portapapeles:\n\n{mp_state['init_point']}\n\n💡 Tip: Abrilo en una ventana de Incógnito e iniciá sesión con:\nUsuario: test_user_4298537724830968734@testuser.com\nClave: kqTMwlqBUK"
+                f"Se copió el link oficial de Mercado Pago al portapapeles:\n\n{mp_state['init_point']}\n\n💡 Tip: Abrilo en una ventana de Incógnito e iniciá sesión con:\nUsuario: test_user_3396812459521297521@testuser.com\nClave: xOypfBFrON"
             )
 
         btn_auto_mp = tk.Button(f_mp_actions, text="⚡ Acreditar", font=(FONT_FAMILY, 8, "bold"), bg="#DCFCE7", fg="#166534", relief="flat", cursor="hand2", command=autocompletar_mp)

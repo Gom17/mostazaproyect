@@ -100,7 +100,7 @@ export default function HistoryScreen() {
   };
 
   return (
-    <SafeAreaView style={styles.safeArea}>
+    <SafeAreaView style={styles.safeArea} edges={['top', 'left', 'right']}>
       {/* Topbar Header */}
       <View style={styles.header}>
         <View style={{ flex: 1, paddingRight: 8 }}>
@@ -357,7 +357,7 @@ const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
     backgroundColor: '#F8FAFC',
-    paddingBottom: Platform.OS === 'web' ? 70 : 65,
+    paddingBottom: 0,
   },
   header: {
     backgroundColor: '#FFFFFF',

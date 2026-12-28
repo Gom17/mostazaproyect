@@ -92,7 +92,7 @@ export default function ProfileScreen() {
   };
 
   return (
-    <SafeAreaView style={styles.safeArea}>
+    <SafeAreaView style={styles.safeArea} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
         <Text style={styles.headerTitle}>👤 MI TURNO Y RENDICIÓN</Text>
         <Text style={styles.headerSub}>Control de Jornada Laboral, Liquidación de Caja y Salida</Text>

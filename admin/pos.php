@@ -508,7 +508,7 @@ if ($pedidosTakeawayRes) {
                             </button>
                         </div>
                         <div style="font-size:0.8rem;color:#475569;">
-                            <strong>Usuario Comprador de Prueba (Incógnito):</strong> <code>test_user_4298537724830968734@testuser.com</code> (Clave: <code>kqTMwlqBUK</code>) · Tarjeta: <code>5031 7557 3453 0604</code>
+                            <strong>Usuario Comprador de Prueba (Incógnito):</strong> <code>test_user_3396812459521297521@testuser.com</code> (Clave: <code>xOypfBFrON</code>) · Tarjeta: <code>5031 7557 3453 0604</code>
                         </div>
                     </div>
                 </div>

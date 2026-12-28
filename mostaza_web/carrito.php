@@ -658,8 +658,8 @@ if ($sucursalesWebRes) {
                                         <i class="fa-solid fa-triangle-exclamation"></i> Importante al probar en la misma PC: Abrí el link en <strong>Ventana de Incógnito (Ctrl+Shift+N)</strong> para que no choque con tu cuenta real de Alberto Emanuel.
                                     </div>
                                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:4px;">
-                                        <span>👤 <strong>Comprador Prueba:</strong> TESTUSER4298537724830968734 · <strong>Clave:</strong> kqTMwlqBUK</span>
-                                        <button type="button" onclick="copiarTexto('TESTUSER4298537724830968734')" style="background:rgba(255,255,255,0.2); color:#fff; border:none; padding:2px 8px; border-radius:5px; font-size:0.7rem; font-weight:800; cursor:pointer;">Copiar Usuario</button>
+                                        <span>👤 <strong>Comprador Prueba:</strong> TESTUSER3396812459521297521 · <strong>Clave:</strong> xOypfBFrON</span>
+                                        <button type="button" onclick="copiarTexto('TESTUSER3396812459521297521')" style="background:rgba(255,255,255,0.2); color:#fff; border:none; padding:2px 8px; border-radius:5px; font-size:0.7rem; font-weight:800; cursor:pointer;">Copiar Usuario</button>
                                     </div>
                                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
                                         <span>💳 <strong>Tarjeta:</strong> 5031 7557 3453 0604 · <strong>APRO</strong> · Vto: <strong>11/30</strong> · CVV: <strong>123</strong> · DNI: <strong>12345678</strong></span>

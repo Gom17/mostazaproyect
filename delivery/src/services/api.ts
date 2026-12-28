@@ -48,6 +48,11 @@ const fetchWithTimeout = async (url: string, options: RequestInit = {}, timeoutM
       signal: controller.signal,
     });
     return res;
+  } catch (err: any) {
+    if (err.name === 'AbortError' || err.message?.includes('canceled') || err.message?.includes('timeout') || err.message?.includes('Network request failed')) {
+      throw new Error('El servidor tardó en responder. Verificá que el celular esté en la misma red Wi-Fi y reintentá.');
+    }
+    throw err;
   } finally {
     clearTimeout(timeout);
   }
@@ -95,7 +100,7 @@ export const ApiService = {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ email, app: 'delivery' }),
-      });
+      }, 30000);
       if (!res.ok) throw new Error(`HTTP Error ${res.status}`);
       return await res.json();
     } catch (e: any) {

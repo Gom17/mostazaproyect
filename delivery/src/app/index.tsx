@@ -155,7 +155,7 @@ export default function HomeScreen() {
   );
 
   return (
-    <SafeAreaView style={styles.safeArea}>
+    <SafeAreaView style={styles.safeArea} edges={['top', 'left', 'right']}>
       {/* Header Corporativo Superior con Salir/Cerrar Sesión */}
       <DeliveryHeader
         rider={rider}
@@ -380,7 +380,7 @@ const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
     backgroundColor: '#F8FAFC',
-    paddingBottom: Platform.OS === 'web' ? 70 : 65,
+    paddingBottom: 0,
   },
   shiftBar: {
     backgroundColor: '#FFFFFF',

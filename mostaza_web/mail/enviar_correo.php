@@ -27,6 +27,7 @@ function enviarTokenPorCorreo($destinatario, $nombre, $token) {
         $mail->Password   = MAIL_PASS;
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port       = MAIL_PORT;
+        $mail->Timeout    = 10;
         $mail->CharSet    = 'UTF-8';
 
         $mail->setFrom(MAIL_USER, MAIL_FROM_NAME);
@@ -71,6 +72,7 @@ function enviarConfirmacionPedidoPorCorreo($destinatario, $nombre, $pedido, $det
         $mail->Password   = MAIL_PASS;
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port       = MAIL_PORT;
+        $mail->Timeout    = 10;
         $mail->CharSet    = 'UTF-8';
 
         $mail->setFrom(MAIL_USER, MAIL_FROM_NAME);
@@ -172,6 +174,7 @@ function enviarMensajeContacto($nombreCliente, $emailCliente, $mensaje) {
         $mail->Password   = MAIL_PASS;
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port       = MAIL_PORT;
+        $mail->Timeout    = 10;
         $mail->CharSet    = 'UTF-8';
 
         $mail->setFrom(MAIL_USER, MAIL_FROM_NAME);

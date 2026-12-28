@@ -680,9 +680,14 @@ export default function CheckoutScreen() {
                 )}
 
                 {!pagoConfirmado && (
-                  <TouchableOpacity style={s.mpOpenBtn} onPress={abrirCheckoutMp} activeOpacity={0.85}>
-                    <Text style={s.mpOpenBtnTxt}>🌐 Abrir Mercado Pago · Pagar {money(calc.total)}</Text>
-                  </TouchableOpacity>
+                  <>
+                    <TouchableOpacity style={s.mpOpenBtn} onPress={abrirCheckoutMp} activeOpacity={0.85}>
+                      <Text style={s.mpOpenBtnTxt}>🌐 Abrir Mercado Pago · Pagar {money(calc.total)}</Text>
+                    </TouchableOpacity>
+                    <View style={s.mpTestTip}>
+                      <Text style={s.mpTestTipTxt}>🧪 <Text style={{ fontWeight: '900' }}>Comprador prueba:</Text> TESTUSER3396812459521297521 · <Text style={{ fontWeight: '900' }}>Clave:</Text> xOypfBFrON</Text>
+                    </View>
+                  </>
                 )}
 
                 {!pagoConfirmado ? (
@@ -954,8 +959,10 @@ const s = StyleSheet.create({
   mpErrTxt: { color: '#B91C1C', fontWeight: '700', fontSize: 12, marginTop: 8, textAlign: 'center' },
   pollingRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, marginBottom: 10 },
   pollingTxt: { fontSize: 11, color: '#0369A1', fontWeight: '700' },
-  mpOpenBtn: { backgroundColor: '#009EE3', borderRadius: 12, paddingVertical: 12, alignItems: 'center', marginBottom: 8 },
+  mpOpenBtn: { backgroundColor: '#009EE3', borderRadius: 12, paddingVertical: 12, alignItems: 'center', marginBottom: 6 },
   mpOpenBtnTxt: { color: C.white, fontWeight: '900', fontSize: 13 },
+  mpTestTip: { backgroundColor: '#E0F2FE', borderRadius: 8, paddingHorizontal: 10, paddingVertical: 6, marginBottom: 8, borderWidth: 1, borderColor: '#BAE6FD' },
+  mpTestTipTxt: { fontSize: 10, color: '#0369A1', textAlign: 'center' },
   acreditBtn: { backgroundColor: '#059669', borderRadius: 12, paddingVertical: 12, alignItems: 'center' },
   acreditBtnTxt: { color: C.white, fontWeight: '900', fontSize: 13 },
   approvedBanner: { backgroundColor: '#DCFCE7', borderWidth: 1.5, borderColor: '#10B981', borderRadius: 12, padding: 12, alignItems: 'center' },
